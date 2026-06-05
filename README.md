@@ -1,0 +1,1 @@
+# Cernos overlay — releasesnInstaller and auto-update feed for the Cernos desktop overlay.nDownload: https://app.cernos.app/download
